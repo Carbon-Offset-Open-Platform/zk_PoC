@@ -1,0 +1,34 @@
+{
+  "$schema": "https://example.com/zk-data-schema/v1",
+  "version": "1.0.0",
+  "public": {
+    "wallet_address": "0x...",
+    "timestamp": 0000000000,
+    "schema_version": "..."
+  },
+  "proven": {
+    "age": {
+      "claim": "<number>",
+      "zero_knowledge": "age >= 18"
+    },
+    "credit_score": {
+      "claim": "<number>",
+      "zero_knowledge": "score >= 700"
+    },
+    "identity_hash": "<zk-hash-of-identity>",
+    "income_range": {
+      "claim": "<range-label>",
+      "zero_knowledge": ">= <min>, < <max>"
+    },
+    "kyc_status": {
+      "claim": "verified",
+      "zero_knowledge": "verified_by_authority"
+    }
+  },
+  "zk_proof": {
+    "protocol": "snark",
+    "public_input_hash": "<keccak256(public_proven_values)>",
+    "verification_key_id": "...",
+    "proof": "<proof-string>"
+  }
+}

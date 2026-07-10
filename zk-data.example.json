@@ -1,0 +1,34 @@
+{
+  "$schema": "https://example.com/zk-data-schema/v1",
+  "version": "1.0.0",
+  "public": {
+    "wallet_address": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb",
+    "timestamp": 1720656000,
+    "schema_version": "v1.0"
+  },
+  "proven": {
+    "age": {
+      "claim": "25",
+      "zero_knowledge": "age >= 18"
+    },
+    "credit_score": {
+      "claim": "750",
+      "zero_knowledge": "score >= 700"
+    },
+    "identity_hash": "0x8a9b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1",
+    "income_range": {
+      "claim": "$75,000 - $99,999",
+      "zero_knowledge": ">= 75000, < 100000"
+    },
+    "kyc_status": {
+      "claim": "verified",
+      "zero_knowledge": "verified_by_authority"
+    }
+  },
+  "zk_proof": {
+    "protocol": "snark",
+    "public_input_hash": "0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef",
+    "verification_key_id": "vk_v1_mainnet_0xabcdef1234567890",
+    "proof": "0x40001872a6f725766b96c7c9a90d51a49d3730168d731e7e30c5c5f7a5f3c2a910b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1"
+  }
+}
